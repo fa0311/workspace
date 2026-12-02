@@ -1,0 +1,60 @@
+[submodule "twitter-workspace"]
+	path = twitter-workspace
+	url = https://github.com/fa0311/twitter-workspace
+[submodule "github-archiver"]
+	path = github-archiver
+	url = https://github.com/fa0311/github-archiver
+[submodule "simple-cert-generater"]
+	path = simple-cert-generater
+	url = https://github.com/fa0311/simple-cert-generater
+[submodule "file-transfer-system"]
+	path = file-transfer-system
+	url = https://github.com/fa0311/file-transfer-system
+[submodule "better-tokuly"]
+	path = better-tokuly
+	url = https://github.com/fa0311/better-tokuly
+[submodule "return-line-notify"]
+	path = return-line-notify
+	url = https://github.com/fa0311/return-line-notify
+[submodule "crypto-rate-line-notify"]
+	path = crypto-rate-line-notify
+	url = https://github.com/fa0311/crypto-rate-line-notify
+[submodule "tunnel-portal"]
+	path = tunnel-portal
+	url = https://github.com/fa0311/tunnel-portal
+[submodule "discord-voice-status-summary"]
+	path = discord-voice-status-summary
+	url = https://github.com/fa0311/discord-voice-status-summary
+[submodule "simple-mcsrvstat-discord"]
+	path = simple-mcsrvstat-discord
+	url = https://github.com/fa0311/simple-mcsrvstat-discord
+[submodule "house-manager-discord"]
+	path = house-manager-discord
+	url = https://github.com/fa0311/house-manager-discord
+[submodule "ovpnmux"]
+	path = ovpnmux
+	url = https://github.com/fa0311/ovpnmux
+[submodule "mediamtx-viewer"]
+	path = mediamtx-viewer
+	url = https://github.com/fa0311/mediamtx-viewer
+[submodule "hentai-downloader"]
+	path = hentai-downloader
+	url = https://github.com/fa0311/hentai-downloader
+[submodule "cloudflare-error-page-docker"]
+	path = cloudflare-error-page-docker
+	url = https://github.com/fa0311/cloudflare-error-page-docker
+[submodule "close-claw"]
+	path = close-claw
+	url = https://github.com/fa0311/close-claw
+[submodule "geoblock-api"]
+	path = geoblock-api
+	url = https://github.com/fa0311/geoblock-api
+[submodule "cocoro-plus"]
+	path = cocoro-plus
+	url = https://github.com/fa0311/cocoro-plus
+[submodule "docker-compose-map"]
+	path = docker-compose-map
+	url = https://github.com/fa0311/docker-compose-map
+[submodule "docker-compose-formatter"]
+	path = docker-compose-formatter
+	url = https://github.com/fa0311/docker-compose-formatter
