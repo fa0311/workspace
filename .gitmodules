@@ -109,3 +109,6 @@
 [submodule "server-workspace/docker-dtv-aio-server"]
 	path = server-workspace/docker-dtv-aio-server
 	url = https://github.com/fa0311/docker-dtv-aio-server.git
+[submodule "server-workspace/madori-snap"]
+	path = server-workspace/madori-snap
+	url = https://github.com/fa0311/madori-snap.git
