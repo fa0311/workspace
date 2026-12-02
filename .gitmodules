@@ -74,13 +74,13 @@
 	path = windows_pathlib
 	url = https://github.com/fa0311/windows_pathlib
 [submodule "zenn-topic-analyze"]
-	path = zenn-topic-analyze
+	path = apps-workspace/zenn-topic-analyze
 	url = https://github.com/fa0311/zenn-topic-analyze
 [submodule "dmm-game-docker"]
-	path = dmm-game-docker
+	path = apps-workspace/dmm-game-docker
 	url = https://github.com/fa0311/dmm-game-docker
 [submodule "nissay_401k_app"]
-	path = nissay_401k_app
+	path = apps-workspace/nissay_401k_app
 	url = https://github.com/fa0311/nissay_401k_app
 [submodule "dart_cspell_cli"]
 	path = dart_cspell_cli
@@ -89,16 +89,16 @@
 	path = server-workspace/DeepNextcloud
 	url = https://github.com/fa0311/DeepNextcloud
 [submodule "calendar"]
-	path = calendar
+	path = apps-workspace/calendar
 	url = https://github.com/zunoser/calendar
 [submodule "active-user-role"]
-	path = active-user-role
+	path = apps-workspace/active-user-role
 	url = https://github.com/zunoser/active-user-role
 [submodule "DMMGamePlayerFastLauncher"]
-	path = DMMGamePlayerFastLauncher
+	path = apps-workspace/DMMGamePlayerFastLauncher
 	url = https://github.com/fa0311/DMMGamePlayerFastLauncher
 [submodule "vrc_manager"]
-	path = vrc_manager
+	path = apps-workspace/vrc_manager
 	url = https://github.com/fa0311/vrc_manager
 [submodule "dart-pub-info"]
 	path = dart-pub-info
