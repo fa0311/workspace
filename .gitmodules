@@ -100,3 +100,9 @@
 [submodule "vrc_manager"]
 	path = vrc_manager
 	url = https://github.com/fa0311/vrc_manager
+[submodule "dart-pub-info"]
+	path = dart-pub-info
+	url = https://github.com/fa0311/dart-pub-info
+[submodule "Mirakurun"]
+	path = Mirakurun
+	url = https://github.com/fa0311/Mirakurun
