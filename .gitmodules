@@ -58,3 +58,15 @@
 [submodule "docker-compose-formatter"]
 	path = docker-compose-formatter
 	url = https://github.com/fa0311/docker-compose-formatter
+[submodule "vrchat-status-bot"]
+	path = vrchat-status-bot
+	url = https://github.com/zunoser/vrchat-status-bot
+[submodule "flutter_cspell"]
+	path = flutter_cspell
+	url = https://github.com/fa0311/flutter_cspell
+[submodule "zenn-icons"]
+	path = zenn-icons
+	url = https://github.com/fa0311/zenn-icons
+[submodule "typescript-design-skill"]
+	path = typescript-design-skill
+	url = https://github.com/fa0311/typescript-design-skill
