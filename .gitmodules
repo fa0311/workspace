@@ -62,16 +62,16 @@
 	path = server-workspace/vrchat-status-bot
 	url = https://github.com/zunoser/vrchat-status-bot
 [submodule "flutter_cspell"]
-	path = flutter_cspell
+	path = devtools-workspace/flutter_cspell
 	url = https://github.com/fa0311/flutter_cspell
 [submodule "zenn-icons"]
-	path = zenn-icons
+	path = devtools-workspace/zenn-icons
 	url = https://github.com/fa0311/zenn-icons
 [submodule "typescript-design-skill"]
-	path = typescript-design-skill
+	path = devtools-workspace/typescript-design-skill
 	url = https://github.com/fa0311/typescript-design-skill
 [submodule "windows_pathlib"]
-	path = windows_pathlib
+	path = devtools-workspace/windows_pathlib
 	url = https://github.com/fa0311/windows_pathlib
 [submodule "zenn-topic-analyze"]
 	path = apps-workspace/zenn-topic-analyze
@@ -83,7 +83,7 @@
 	path = apps-workspace/nissay_401k_app
 	url = https://github.com/fa0311/nissay_401k_app
 [submodule "dart_cspell_cli"]
-	path = dart_cspell_cli
+	path = devtools-workspace/dart_cspell_cli
 	url = https://github.com/fa0311/dart_cspell_cli
 [submodule "DeepNextcloud"]
 	path = server-workspace/DeepNextcloud
@@ -101,7 +101,7 @@
 	path = apps-workspace/vrc_manager
 	url = https://github.com/fa0311/vrc_manager
 [submodule "dart-pub-info"]
-	path = dart-pub-info
+	path = devtools-workspace/dart-pub-info
 	url = https://github.com/fa0311/dart-pub-info
 [submodule "Mirakurun"]
 	path = server-workspace/Mirakurun
