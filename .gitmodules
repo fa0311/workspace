@@ -70,3 +70,33 @@
 [submodule "typescript-design-skill"]
 	path = typescript-design-skill
 	url = https://github.com/fa0311/typescript-design-skill
+[submodule "windows_pathlib"]
+	path = windows_pathlib
+	url = https://github.com/fa0311/windows_pathlib
+[submodule "zenn-topic-analyze"]
+	path = zenn-topic-analyze
+	url = https://github.com/fa0311/zenn-topic-analyze
+[submodule "dmm-game-docker"]
+	path = dmm-game-docker
+	url = https://github.com/fa0311/dmm-game-docker
+[submodule "nissay_401k_app"]
+	path = nissay_401k_app
+	url = https://github.com/fa0311/nissay_401k_app
+[submodule "dart_cspell_cli"]
+	path = dart_cspell_cli
+	url = https://github.com/fa0311/dart_cspell_cli
+[submodule "DeepNextcloud"]
+	path = DeepNextcloud
+	url = https://github.com/fa0311/DeepNextcloud
+[submodule "calendar"]
+	path = calendar
+	url = https://github.com/zunoser/calendar
+[submodule "active-user-role"]
+	path = active-user-role
+	url = https://github.com/zunoser/active-user-role
+[submodule "DMMGamePlayerFastLauncher"]
+	path = DMMGamePlayerFastLauncher
+	url = https://github.com/fa0311/DMMGamePlayerFastLauncher
+[submodule "vrc_manager"]
+	path = vrc_manager
+	url = https://github.com/fa0311/vrc_manager
