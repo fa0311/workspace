@@ -24,7 +24,6 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 | dmm-game-docker | Dockerfile | DMM GAME PLAYER の CLI を Docker で動かす |
 | vrc_manager | Dart (Flutter) | 非公式 VRChat モバイルアプリ |
 | nissay_401k_app | Dart (Flutter) | 日本生命の確定拠出年金のサードパーティアプリ |
-| zenn-topic-analyze | Jupyter Notebook | Zenn のトピックのスナップショット分析 |
 | calendar | TypeScript | zunoser のイベントカレンダー。イベントの登録は issue で届く |
 | active-user-role | Python | 直近14日に発言したユーザーへアクティブロールを付ける Discord bot（zunoser） |
 

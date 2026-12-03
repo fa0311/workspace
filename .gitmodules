@@ -73,9 +73,6 @@
 [submodule "windows_pathlib"]
 	path = devtools-workspace/windows_pathlib
 	url = https://github.com/fa0311/windows_pathlib
-[submodule "zenn-topic-analyze"]
-	path = apps-workspace/zenn-topic-analyze
-	url = https://github.com/fa0311/zenn-topic-analyze
 [submodule "dmm-game-docker"]
 	path = apps-workspace/dmm-game-docker
 	url = https://github.com/fa0311/dmm-game-docker
