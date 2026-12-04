@@ -16,11 +16,13 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 
 この2つは、このワークスペースからは触らず、状態確認の対象にも含めません。
 
+`apps-workspace/DMMGamePlayerFastLauncher` も別で対応しているので、状態確認の対象に含めません。
+
 ### apps-workspace/
 
 | ディレクトリ | 言語 | 概要 |
 |---|---|---|
-| DMMGamePlayerFastLauncher | Python | DMM GAME PLAYER のゲームを高速に起動する Windows 向けランチャー。利用者が多く、issue が来やすい |
+| DMMGamePlayerFastLauncher | Python | DMM GAME PLAYER のゲームを高速に起動する Windows 向けランチャー（別で対応） |
 | dmm-game-docker | Dockerfile | DMM GAME PLAYER の CLI を Docker で動かす |
 | vrc_manager | Dart (Flutter) | 非公式 VRChat モバイルアプリ |
 | nissay_401k_app | Dart (Flutter) | 日本生命の確定拠出年金のサードパーティアプリ |
@@ -70,10 +72,10 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 
 「直近の issue や PR、Actions を確認して」と頼まれたときの対象は、このリポジトリと `.gitmodules` に載っている submodule だけです。owner の全リポジトリではありません。
 
-- 対象一覧：`grep url .gitmodules` に fa0311/workspace を足し、twitter-workspace と better-tokuly を除く。
+- 対象一覧：`grep url .gitmodules` に fa0311/workspace を足し、twitter-workspace・better-tokuly・DMMGamePlayerFastLauncher を除く。
 - submodule の中にある他者のリポジトリ（docker-dtv-aio-server 配下など）は対象外。
 - Actions は、ワークフローとブランチごとに最新の実行だけを見ます。すでに成功に戻っているものは報告しません。
-- 利用者から届いた不具合報告（特に DMMGamePlayerFastLauncher）は優先度を上げて先に報告します。
+- 利用者から届いた不具合報告は優先度を上げて先に報告します。
 
 ## スキル
 
@@ -87,6 +89,7 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 
 - fa0311 と zunoser のリポジトリへの PR は、確認を取らずに出してかまいません。状態確認で見つかった、直せる問題（CI の失敗、CI が落ちている dependabot PR など）は、報告だけで終わらせず修正の PR まで出します。
 - 変更は PR で出し、マージはユーザーが明示的に OK（LGTM など）を出してからにします。CI が実行中なら、通るのを待ってからマージします。
+- 例外として Dependabot の PR は、テストがしっかりあるリポジトリで CI が通っていれば、確認を取らずにマージしてかまいません。テストがない、または lint・型チェックだけのリポジトリでは慎重に扱い、ローカルで動作を確かめるか、ユーザーに確認してからにします。
 - PR の説明と報告では、観察した事実・そこからの推測・未確認のことを分けて書きます。原因が確定していないものは「不明」と書きます。
 - 既存のコードスタイルに合わせ、レビューしやすい最小限の差分にします。読みにくい防御的なコードより、単純な仕組みを選びます。
 - このリポジトリは公開されています。個人情報、トークン、内部の URL などを書かないでください。

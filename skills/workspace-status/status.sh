@@ -10,7 +10,7 @@ repos() {
   echo fa0311/workspace
   git -C "$root" config -f .gitmodules --get-regexp '\.url$' | awk '{print $2}' \
     | sed -E 's#^https://github.com/##; s#\.git$##' \
-    | grep -vE '/(twitter-workspace|better-tokuly)$'
+    | grep -vE '/(twitter-workspace|better-tokuly|DMMGamePlayerFastLauncher)$'
 }
 
 repos | while read -r r; do

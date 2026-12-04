@@ -7,7 +7,7 @@ description: このワークスペースが対象とするリポジトリの、�
 
 ## 対象
 
-このリポジトリと `.gitmodules` の submodule だけを対象にします。twitter-workspace と better-tokuly は別の場所で開発しているので除きます。submodule の中にある他者のリポジトリも対象外です。詳しくは `AGENTS.md` の「状態確認」を見てください。
+このリポジトリと `.gitmodules` の submodule だけを対象にします。twitter-workspace・better-tokuly・DMMGamePlayerFastLauncher は別で対応しているので除きます。submodule の中にある他者のリポジトリも対象外です。詳しくは `AGENTS.md` の「状態確認」を見てください。
 
 ## 手順
 
@@ -24,9 +24,9 @@ description: このワークスペースが対象とするリポジトリの、�
 
 ## 報告の形
 
-- 先頭に「優先して対応が必要なもの」を置きます。利用者からの不具合報告（特に DMMGamePlayerFastLauncher）、main で失敗している CI、まだ返信していない新しい issue などです。
+- 先頭に「優先して対応が必要なもの」を置きます。利用者からの不具合報告、main で失敗している CI、まだ返信していない新しい issue などです。
 - Actions は表にします（リポジトリ / ワークフロー・ブランチ / 原因）。
-- PR は種類ごとに分けます。自分の PR、外部の方の PR、bot の PR です。dependabot は件数とリポジトリ名だけにまとめます。
+- PR は種類ごとに分けます。自分の PR、外部の方の PR、bot の PR です。dependabot は件数とリポジトリ名だけにまとめます。テストがしっかりあるリポジトリで CI が通っている dependabot の PR は、報告の前にマージしてかまいません（`AGENTS.md` の作業ルール）。
 - issue は、新しいものを中心に書きます。長く放置されているものは件数だけにします。
 - 推測は推測として書きます。ログを見ていない失敗の原因は書きません。
 - 最後に、次にやれそうなことを1つ提案します。
