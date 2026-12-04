@@ -82,6 +82,7 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 `skills/<名前>/SKILL.md` に、繰り返し使う手順を Agent Skills 形式で置いています。ツールがスキルを自動で読み込まない場合も、該当する作業の前にこのファイルを読んでください。`.claude/skills` は `skills/` へのシンボリックリンクです。
 
 - `workspace-status`：issue・PR・Actions の状態確認。一覧は `skills/workspace-status/status.sh` で集められます。
+- `pr-screenshots`：PR の説明やコメントに画像を貼る。アップロードは `skills/pr-screenshots/upload.sh` でできます。
 
 スキルはこのワークスペースで自由に追加・更新してかまいません。特定のサービスに依存しない書き方にし、手順をスクリプトにできるものはスキルと同じディレクトリに置きます。
 
