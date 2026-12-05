@@ -22,8 +22,7 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 
 | ディレクトリ | 言語 | 概要 |
 |---|---|---|
-| DMMGamePlayerFastLauncher | Python | DMM GAME PLAYER のゲームを高速に起動する Windows 向けランチャー（別で対応） |
-| dmm-game-docker | Dockerfile | DMM GAME PLAYER の CLI を Docker で動かす |
+| DMMGamePlayerFastLauncher | Python | DMM GAME PLAYER のゲームを高速に起動するランチャー。Windows のほか、Linux デスクトップと Docker でも動く（別で対応） |
 | vrc_manager | Dart (Flutter) | 非公式 VRChat モバイルアプリ |
 | nissay_401k_app | Dart (Flutter) | 日本生命の確定拠出年金のサードパーティアプリ |
 | calendar | TypeScript | zunoser のイベントカレンダー。イベントの登録は issue で届く |
