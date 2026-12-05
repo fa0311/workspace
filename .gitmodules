@@ -73,9 +73,6 @@
 [submodule "windows_pathlib"]
 	path = devtools-workspace/windows_pathlib
 	url = https://github.com/fa0311/windows_pathlib
-[submodule "dmm-game-docker"]
-	path = apps-workspace/dmm-game-docker
-	url = https://github.com/fa0311/dmm-game-docker
 [submodule "nissay_401k_app"]
 	path = apps-workspace/nissay_401k_app
 	url = https://github.com/fa0311/nissay_401k_app
