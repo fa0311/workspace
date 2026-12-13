@@ -106,3 +106,6 @@
 [submodule "server-workspace/madori-snap"]
 	path = server-workspace/madori-snap
 	url = https://github.com/fa0311/madori-snap.git
+[submodule "server-workspace/wa7600-dtcp"]
+	path = server-workspace/wa7600-dtcp
+	url = https://github.com/fa0311/wa7600-dtcp.git

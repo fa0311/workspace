@@ -54,6 +54,7 @@ fa0311（ふぁ）の個人開発リポジトリを、カテゴリ別の git sub
 | docker-compose-map | Python | Docker Compose の構成を Mermaid で描く |
 | docker-compose-formatter | JavaScript | docker compose ファイルの整形・並べ替え |
 | docker-dtv-aio-server | Dockerfile | 日本のデジタルテレビの受信・録画・配信オールインワン（中に他者のリポジトリを submodule で含む） |
+| wa7600-dtcp | Python | HUMAX WA-7600 の DTCP-IP 配信を pydtcpip で受信・復号する調査メモ |
 | Mirakurun | TypeScript | チューナー API サーバー（fork） |
 | mediamtx-viewer | TypeScript | MediaMTX の配信を WebRTC / HLS / MoQ で見る単一ページ |
 | DeepNextcloud | Python | Nextcloud の画像を DeepDanbooru でタグ付け |
